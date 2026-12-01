@@ -1,0 +1,9 @@
+{
+  "appName": "ORBIT",
+  "tagline": "Research. Intelligence. Performance.",
+  "version": "1.0.0",
+  "defaultPort": 3000,
+  "maxPortAttempts": 20,
+  "maxScreenshotBytes": 15728640,
+  "allowedImageTypes": ["image/png", "image/jpeg", "image/webp", "image/gif"]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "orbit",
+  "version": "1.0.0",
+  "description": "ORBIT — Market Intelligence & Research Terminal (local, no charting)",
+  "main": "backend/server.js",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node backend/server.js",
+    "stop": "node scripts/stop.js",
+    "test": "node test/run-tests.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "12.9.0",
+    "express": "4.22.3"
+  }
+}
